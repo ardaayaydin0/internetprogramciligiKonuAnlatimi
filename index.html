@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>PHP Çalışma Notları</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    padding: 20px;
+    line-height: 1.6;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: auto;
+}
+h1, h2 {
+    color: #333;
+}
+h1 {
+    text-align: center;
+}
+.box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-left: 5px solid #4CAF50;
+    margin: 15px 0;
+}
+code {
+    background: #eee;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+pre {
+    background: #222;
+    color: #0f0;
+    padding: 10px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+.important {
+    color: red;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>PHP Çalışma Notları</h1>
+
+<h2>1. Değişkenler</h2>
+<div class="box">
+- Değişkenler <code>$</code> ile başlar. <br>
+- Büyük/küçük harf duyarlıdır.
+</div>
+
+<pre>
+$ad = "Arda";
+$yas = 20;
+</pre>
+
+<div class="important">
+$ad ile $Ad farklıdır!
+</div>
+
+---
+
+<h2>2. Echo Kullanımı</h2>
+<div class="box">
+Ekrana yazdırma komutudur.
+</div>
+
+<pre>
+echo "Merhaba";
+echo "Merhaba " . $ad;
+</pre>
+
+---
+
+<h2>3. Operatörler</h2>
+
+<div class="box">
+<b>Aritmetik:</b> + - * / % <br>
+<b>Birleştirme:</b> . <br>
+<b>Karşılaştırma:</b> == != > < >=
+</div>
+
+<pre>
+echo 15 % 4; // 3
+echo "100" . "200"; // 100200
+</pre>
+
+---
+
+<h2>4. Artırma / Azaltma</h2>
+
+<pre>
+$a = 8;
+echo $a++; // 8 (sonra 9 olur)
+
+$a = 8;
+echo ++$a; // 9
+</pre>
+
+<div class="important">
+$a++ önce yazdırır sonra artırır <br>
+++$a önce artırır sonra yazdırır
+</div>
+
+---
+
+<h2>5. Koşul Yapıları</h2>
+
+<pre>
+if($not >= 50){
+    echo "geçti";
+}else{
+    echo "kaldı";
+}
+</pre>
+
+---
+
+<h2>6. Kısa If (Ternary)</h2>
+
+<pre>
+echo ($not >= 50) ? "geçti" : "kaldı";
+</pre>
+
+---
+
+<h2>7. Veri Türleri</h2>
+
+<div class="box">
+string, integer, boolean, double
+</div>
+
+<pre>
+$sayi = 10;
+echo gettype($sayi); // integer
+</pre>
+
+---
+
+<h2>8. isset() ve empty()</h2>
+
+<pre>
+$ad = "Ali";
+
+isset($ad); // true
+empty($ad); // false
+</pre>
+
+<div class="important">
+isset → tanımlı mı? <br>
+empty → boş mu?
+</div>
+
+---
+
+<h2>9. Sabitler</h2>
+
+<pre>
+define("PI", 3.14);
+</pre>
+
+---
+
+<h2>10. ÖNEMLİ SINAV TUZAKLARI</h2>
+
+<div class="box">
+✔ Büyük-küçük harf farkı <br>
+✔ $a++ vs ++$a <br>
+✔ . operatörü (string birleştirme) <br>
+✔ % (mod alma) <br>
+✔ isset vs empty <br>
+✔ echo çıktısı soruları
+</div>
+
+---
+
+<h2>11. Mini Ezber Soruları</h2>
+
+<pre>
+$sayi = 15;
+echo $sayi % 4; // ?
+
+$a = 8;
+echo $a++; // ?
+
+$a = 8;
+echo ++$a; // ?
+
+$meyve = "elma";
+$Meyve = "armut";
+echo $meyve; // ?
+</pre>
+
+</div>
+
+</body>
+</html>
